@@ -1,0 +1,13 @@
+{
+  "name": "music-school",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev textbook",
+    "build": "vitepress build textbook",
+    "preview": "vitepress preview textbook"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4"
+  }
+}
